@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+
+# Local data & caches
+data/
+.streamlit/
+
+# (If you accidentally have an outer repo, ignore the inner folder name)
+MilkCrate/
+# Large local artifacts — do not push
+models/
+model_*.joblib
+model_version*.joblib
+model_ensemble_soft.joblib
+cached_*.npy
+*.pkl
+# Large local artifacts — do not push
+models/
+model_*.joblib
+model_version*.joblib
+model_ensemble_soft.joblib
+cached_*.npy
+*.pkl
+
+.DS_Store
+*.swp
+*.swo
+
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+.env
+models/
+model_*.joblib
+model_version*.joblib
+model_*.pkl
+*.pkl
+cached_*.npy
+*.npy
+*.tsv
+catboost_info/
+urbansound8k/
+dataset1/
+
+.DS_Store
+
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+models/
+model_*.joblib
+model_version*.joblib
+model_*.pkl
+*.pkl
+cached_*.npy
+*.npy
+*.tsv
+dataset1/
+!artifacts/model_rf.joblib
+!artifacts/label_encoder.joblib
+!artifacts/model_rf.joblib
+!artifacts/label_encoder.joblib
+artifacts/*.joblib
+!artifacts/model_rf.joblib
+!artifacts/label_encoder.joblib
+!artifacts/model_version1beatport.joblib
+!artifacts/label_encoder.joblib
